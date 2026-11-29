@@ -4924,3 +4924,19 @@ Feed 'Siamese Cats':
 time diff: 0:00:31.396258 | completed run at: 2026-11-29 15:01:09.296670-05:00
 cur followers: 48435 | now following: 20382
 ____________________
+
+2026-11-29 17:00:37.815491-05:00
+prior followers: 48438 | previously following: 20386
+Feed 'Siamese Cats':
+  Followed 11 new users!
+    Of those follows, 10 were posters and 1 were from likes.
+  104 posts in total were viewed during this run.
+  Skipped Posts: (9) - 0 posts were previously seen, 9 were from users already followed, 0 were your posts.
+  Mutuals: 14 posts were from users that follow you, and these posts were liked.
+  Unprocessed: (27) - 4 posts had no media attached, and 23 posts had videos attached.
+  Processed: 54 posts had pics attached: 10 were identified as cat pics and 43 were not cats.
+  1 ERROR(S) ENCOUNTERED PROCESSING PICS FROM THIS FEED 
+pg3 #15. ValueError('Unable to infer channel dimension format'): Unable to infer channel dimension format
+time diff: 0:00:33.221469 | completed run at: 2026-11-29 17:01:11.036960-05:00
+cur followers: 48438 | now following: 20397
+____________________
