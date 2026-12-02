@@ -5395,3 +5395,18 @@ feed.16.post.embed.`app.bsky.embed.recordWithMedia#view`.record.record.`app.bsky
 time diff: 0:00:17.311456 | completed run at: 2026-12-02 09:00:59.161965-05:00
 cur followers: 48585 | now following: 20371
 ____________________
+
+2026-12-02 11:00:42.280747-05:00
+prior followers: 48592 | previously following: 20371
+Feed 'Siamese Cats':
+  Followed 5 new users!
+    Of those follows, 5 were posters and 0 were from likes.
+  123 posts in total were viewed during this run.
+  Skipped Posts: (12) - 0 posts were previously seen, 12 were from users already followed, 0 were your posts.
+  Mutuals: 21 posts were from users that follow you, and these posts were liked.
+  Unprocessed: (19) - 3 posts had no media attached, and 16 posts had videos attached.
+  Processed: 71 posts had pics attached: 5 were identified as cat pics and 66 were not cats.
+  No errors were encountered while processing pics. 
+time diff: 0:00:45.016859 | completed run at: 2026-12-02 11:01:27.297606-05:00
+cur followers: 48592 | now following: 20376
+____________________
