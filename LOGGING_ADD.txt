@@ -5717,3 +5717,25 @@ feed.21.post.embed.`app.bsky.embed.recordWithMedia#view`.record.record.`app.bsky
 time diff: 0:00:29.765173 | completed run at: 2026-12-04 09:01:11.699444-05:00
 cur followers: 48709 | now following: 20134
 ____________________
+
+2026-12-04 11:00:43.860391-05:00
+prior followers: 48713 | previously following: 20134
+Feed 'Siamese Cats':
+  Followed 5 new users!
+    Of those follows, 4 were posters and 1 were from likes.
+  85 posts in total were viewed during this run.
+  Skipped Posts: (7) - 0 posts were previously seen, 7 were from users already followed, 0 were your posts.
+  Mutuals: 10 posts were from users that follow you, and these posts were liked.
+  Unprocessed: (16) - 3 posts had no media attached, and 13 posts had videos attached.
+  Processed: 52 posts had pics attached: 4 were identified as cat pics and 46 were not cats.
+  3 ERROR(S) ENCOUNTERED PROCESSING PICS FROM THIS FEED 
+pg2 #3. ValueError('Unable to infer channel dimension format'): Unable to infer channel dimension format
+pg2 #24. ValueError('Unable to infer channel dimension format'): Unable to infer channel dimension format
+CRITICAL ERROR ENCOUNTERED WHILE GETTING FEED:
+ModelError("1 validation error for Response\nfeed.16.post.embed.`app.bsky.embed.recordWithMedia#view`.record.record.`app.bsky.embed.record#viewRecord`.embeds.0\n  Input tag 'app.bsky.embed.gallery#view' found using 'py_type' | '$type' does not match any of the expected tags: 'app.bsky.embed.images#view', 'app.bsky.embed.video#view', 'app.bsky.embed.external#view', 'app.bsky.embed.record#view', 'app.bsky.embed.recordWithMedia#view' [type=union_tag_invalid, input_value={'items': [{'thumbnail': ...sky.embed.gallery#view'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.10/v/union_tag_invalid"): 1 validation error for Response
+feed.16.post.embed.`app.bsky.embed.recordWithMedia#view`.record.record.`app.bsky.embed.record#viewRecord`.embeds.0
+  Input tag 'app.bsky.embed.gallery#view' found using 'py_type' | '$type' does not match any of the expected tags: 'app.bsky.embed.images#view', 'app.bsky.embed.video#view', 'app.bsky.embed.external#view', 'app.bsky.embed.record#view', 'app.bsky.embed.recordWithMedia#view' [type=union_tag_invalid, input_value={'items': [{'thumbnail': ...sky.embed.gallery#view'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/union_tag_invalid
+time diff: 0:00:30.774467 | completed run at: 2026-12-04 11:01:14.634858-05:00
+cur followers: 48713 | now following: 20139
+____________________
