@@ -5971,3 +5971,24 @@ Feed 'Caturday':
 time diff: 0:00:26.505833 | completed run at: 2026-12-05 08:00:52.188266-05:00
 cur followers: 48760 | now following: 20282
 ____________________
+
+2026-12-05 09:00:25.754310-05:00
+prior followers: 48762 | previously following: 20282
+Feed 'Caturday':
+  Followed 4 new users!
+    Of those follows, 3 were posters and 1 were from likes.
+  72 posts in total were viewed during this run.
+  Skipped Posts: (4) - 0 posts were previously seen, 4 were from users already followed, 0 were your posts.
+  Mutuals: 22 posts were from users that follow you, and these posts were liked.
+  Unprocessed: (5) - 3 posts had no media attached, and 2 posts had videos attached.
+  Processed: 41 posts had pics attached: 3 were identified as cat pics and 37 were not cats.
+  2 ERROR(S) ENCOUNTERED PROCESSING PICS FROM THIS FEED 
+pg2 #24. ValueError('Unable to infer channel dimension format'): Unable to infer channel dimension format
+CRITICAL ERROR ENCOUNTERED WHILE GETTING FEED:
+ModelError("1 validation error for Response\nfeed.10.post.embed.`app.bsky.embed.recordWithMedia#view`.media\n  Input tag 'app.bsky.embed.gallery#view' found using 'py_type' | '$type' does not match any of the expected tags: 'app.bsky.embed.images#view', 'app.bsky.embed.video#view', 'app.bsky.embed.external#view' [type=union_tag_invalid, input_value={'items': [{'thumbnail': ...sky.embed.gallery#view'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.10/v/union_tag_invalid"): 1 validation error for Response
+feed.10.post.embed.`app.bsky.embed.recordWithMedia#view`.media
+  Input tag 'app.bsky.embed.gallery#view' found using 'py_type' | '$type' does not match any of the expected tags: 'app.bsky.embed.images#view', 'app.bsky.embed.video#view', 'app.bsky.embed.external#view' [type=union_tag_invalid, input_value={'items': [{'thumbnail': ...sky.embed.gallery#view'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/union_tag_invalid
+time diff: 0:00:29.726000 | completed run at: 2026-12-05 09:00:55.480310-05:00
+cur followers: 48762 | now following: 20286
+____________________
