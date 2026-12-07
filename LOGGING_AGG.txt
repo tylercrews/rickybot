@@ -758,3 +758,4 @@ LOGGING_AGG_02
 2026-12-05: Successfully aggregated follows from FRI+SAT. Today there were 15 runs, with a total of 157 follows.
 2026-12-06: Items were found in the FRI+SAT s3 bucket from Friday's runs. Aggregating Saturday's results to that existing data.
 2026-12-06: Successfully aggregated follows from FRI+SAT. Today there were 19 runs, with a total of 302 follows.
+2026-12-07: Successfully aggregated follows from SUN. Today there were 12 runs, with a total of 109 follows.
