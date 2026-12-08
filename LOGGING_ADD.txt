@@ -6697,3 +6697,21 @@ pg3 #2. ValueError('Unable to infer channel dimension format'): Unable to infer 
 time diff: 0:00:43.313907 | completed run at: 2026-12-08 15:01:25.960507-05:00
 cur followers: 48853 | now following: 20452
 ____________________
+
+2026-12-08 17:00:41.771662-05:00
+prior followers: 48857 | previously following: 20452
+Feed 'Siamese Cats':
+  Followed 9 new users!
+    Of those follows, 3 were posters and 6 were from likes.
+  43 posts in total were viewed during this run.
+  Skipped Posts: (1) - 0 posts were previously seen, 1 were from users already followed, 0 were your posts.
+  Mutuals: 8 posts were from users that follow you, and these posts were liked.
+  Unprocessed: (9) - 2 posts had no media attached, and 7 posts had videos attached.
+  Processed: 24 posts had pics attached: 3 were identified as cat pics and 20 were not cats.
+  2 ERROR(S) ENCOUNTERED PROCESSING PICS FROM THIS FEED 
+pg1 #1. ValueError('Unable to infer channel dimension format'): Unable to infer channel dimension format
+CRITICAL ERROR ENCOUNTERED WHILE GETTING FEED:
+AttributeError("'NoneType' object has no attribute 'py_type'"): 'NoneType' object has no attribute 'py_type'
+time diff: 0:00:15.470789 | completed run at: 2026-12-08 17:00:57.242451-05:00
+cur followers: 48857 | now following: 20461
+____________________
