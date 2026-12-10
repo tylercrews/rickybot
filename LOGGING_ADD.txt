@@ -7019,3 +7019,24 @@ pg3 #8. ValueError('Unable to infer channel dimension format'): Unable to infer 
 time diff: 0:00:41.207975 | completed run at: 2026-12-10 11:01:23.366829-05:00
 cur followers: 48887 | now following: 20526
 ____________________
+
+2026-12-10 13:00:42.410226-05:00
+prior followers: 48889 | previously following: 20526
+Feed 'Siamese Cats':
+  Followed 7 new users!
+    Of those follows, 7 were posters and 0 were from likes.
+  99 posts in total were viewed during this run.
+  Skipped Posts: (5) - 0 posts were previously seen, 5 were from users already followed, 0 were your posts.
+  Mutuals: 15 posts were from users that follow you, and these posts were liked.
+  Unprocessed: (16) - 1 posts had no media attached, and 15 posts had videos attached.
+  Processed: 63 posts had pics attached: 7 were identified as cat pics and 55 were not cats.
+  2 ERROR(S) ENCOUNTERED PROCESSING PICS FROM THIS FEED 
+pg2 #52. ValueError('Unable to infer channel dimension format'): Unable to infer channel dimension format
+CRITICAL ERROR ENCOUNTERED WHILE GETTING FEED:
+ModelError("1 validation error for Response\nfeed.3.post.embed.`app.bsky.embed.recordWithMedia#view`.media\n  Input tag 'app.bsky.embed.gallery#view' found using 'py_type' | '$type' does not match any of the expected tags: 'app.bsky.embed.images#view', 'app.bsky.embed.video#view', 'app.bsky.embed.external#view' [type=union_tag_invalid, input_value={'items': [{'thumbnail': ...sky.embed.gallery#view'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.10/v/union_tag_invalid"): 1 validation error for Response
+feed.3.post.embed.`app.bsky.embed.recordWithMedia#view`.media
+  Input tag 'app.bsky.embed.gallery#view' found using 'py_type' | '$type' does not match any of the expected tags: 'app.bsky.embed.images#view', 'app.bsky.embed.video#view', 'app.bsky.embed.external#view' [type=union_tag_invalid, input_value={'items': [{'thumbnail': ...sky.embed.gallery#view'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.10/v/union_tag_invalid
+time diff: 0:00:38.257342 | completed run at: 2026-12-10 13:01:20.667568-05:00
+cur followers: 48889 | now following: 20533
+____________________
