@@ -7398,3 +7398,20 @@ Feed 'Caturday':
 time diff: 0:00:24.507884 | completed run at: 2026-12-12 08:00:50.782722-05:00
 cur followers: 48905 | now following: 20476
 ____________________
+
+2026-12-12 09:00:25.848017-05:00
+prior followers: 48906 | previously following: 20476
+Feed 'Caturday':
+  Followed 6 new users!
+    Of those follows, 4 were posters and 2 were from likes.
+  41 posts in total were viewed during this run.
+  Skipped Posts: (3) - 0 posts were previously seen, 3 were from users already followed, 0 were your posts.
+  Mutuals: 8 posts were from users that follow you, and these posts were liked.
+  Unprocessed: (4) - 0 posts had no media attached, and 4 posts had videos attached.
+  Processed: 25 posts had pics attached: 4 were identified as cat pics and 21 were not cats.
+  1 ERROR(S) ENCOUNTERED PROCESSING PICS FROM THIS FEED 
+CRITICAL ERROR ENCOUNTERED WHILE GETTING FEED:
+AttributeError("'NoneType' object has no attribute 'py_type'"): 'NoneType' object has no attribute 'py_type'
+time diff: 0:00:16.099945 | completed run at: 2026-12-12 09:00:41.947962-05:00
+cur followers: 48906 | now following: 20482
+____________________
