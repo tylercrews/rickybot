@@ -7216,3 +7216,20 @@ pg1 #9. <HTTPError 422: 'Unprocessable Entity'>: HTTP Error 422: Unprocessable E
 time diff: 0:00:39.494356 | completed run at: 2026-12-11 17:01:21.976188-05:00
 cur followers: 48899 | now following: 20391
 ____________________
+
+2026-12-11 19:00:26.580183-05:00
+prior followers: 48900 | previously following: 20391
+Feed 'Siamese Cats':
+  Followed 5 new users!
+    Of those follows, 5 were posters and 0 were from likes.
+  115 posts in total were viewed during this run.
+  Skipped Posts: (9) - 0 posts were previously seen, 9 were from users already followed, 0 were your posts.
+  Mutuals: 27 posts were from users that follow you, and these posts were liked.
+  Unprocessed: (20) - 0 posts had no media attached, and 20 posts had videos attached.
+  Processed: 59 posts had pics attached: 5 were identified as cat pics and 52 were not cats.
+  2 ERROR(S) ENCOUNTERED PROCESSING PICS FROM THIS FEED 
+pg1 #25. ValueError('Unable to infer channel dimension format'): Unable to infer channel dimension format
+pg2 #24. ValueError('Unable to infer channel dimension format'): Unable to infer channel dimension format
+time diff: 0:00:37.157844 | completed run at: 2026-12-11 19:01:03.738027-05:00
+cur followers: 48900 | now following: 20396
+____________________
