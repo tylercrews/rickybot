@@ -8436,3 +8436,21 @@ Feed 'Siamese Cats':
 time diff: 0:00:14.679003 | completed run at: 2026-12-17 15:00:58.801307-05:00
 cur followers: 49008 | now following: 20630
 ____________________
+
+2026-12-17 17:00:41.902688-05:00
+prior followers: 49010 | previously following: 20632
+Feed 'Siamese Cats':
+  Followed 4 new users!
+    Of those follows, 3 were posters and 1 were from likes.
+  39 posts in total were viewed during this run.
+  Skipped Posts: (1) - 0 posts were previously seen, 1 were from users already followed, 0 were your posts.
+  Mutuals: 4 posts were from users that follow you, and these posts were liked.
+  Unprocessed: (8) - 2 posts had no media attached, and 6 posts had videos attached.
+  Processed: 25 posts had pics attached: 3 were identified as cat pics and 21 were not cats.
+  2 ERROR(S) ENCOUNTERED PROCESSING PICS FROM THIS FEED 
+pg1 #31. ValueError('Unable to infer channel dimension format'): Unable to infer channel dimension format
+CRITICAL ERROR ENCOUNTERED WHILE GETTING FEED:
+IndexError('list index out of range'): list index out of range
+time diff: 0:00:15.462344 | completed run at: 2026-12-17 17:00:57.365032-05:00
+cur followers: 49010 | now following: 20636
+____________________
