@@ -9679,3 +9679,22 @@ feed.45.post.embed.`app.bsky.embed.recordWithMedia#view`.media
 time diff: 0:00:20.619514 | completed run at: 2026-12-23 13:01:03.171165-05:00
 cur followers: 49194 | now following: 20800
 ____________________
+
+2026-12-23 15:00:44.103729-05:00
+prior followers: 49194 | previously following: 20800
+Feed 'Siamese Cats':
+  Followed 2 new users!
+    Of those follows, 2 were posters and 0 were from likes.
+  89 posts in total were viewed during this run.
+  Skipped Posts: (3) - 0 posts were previously seen, 3 were from users already followed, 0 were your posts.
+  Mutuals: 15 posts were from users that follow you, and these posts were liked.
+  Unprocessed: (20) - 4 posts had no media attached, and 16 posts had videos attached.
+  Processed: 50 posts had pics attached: 2 were identified as cat pics and 46 were not cats.
+  3 ERROR(S) ENCOUNTERED PROCESSING PICS FROM THIS FEED 
+pg1 #10. ValueError('Unable to infer channel dimension format'): Unable to infer channel dimension format
+pg2 #18. ValueError('Unable to infer channel dimension format'): Unable to infer channel dimension format
+CRITICAL ERROR ENCOUNTERED WHILE GETTING FEED:
+AttributeError("'NoneType' object has no attribute 'py_type'"): 'NoneType' object has no attribute 'py_type'
+time diff: 0:00:33.621053 | completed run at: 2026-12-23 15:01:17.724782-05:00
+cur followers: 49194 | now following: 20802
+____________________
