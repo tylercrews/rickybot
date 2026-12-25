@@ -778,3 +778,4 @@ LOGGING_AGG_02
 2026-12-22: Successfully aggregated follows from MON. Today there were 11 runs, with a total of 111 follows.
 2026-12-23: Successfully aggregated follows from TUE. Today there were 10 runs, with a total of 90 follows.
 2026-12-24: Successfully aggregated follows from WED. Today there were 11 runs, with a total of 109 follows.
+2026-12-25: Successfully aggregated follows from THU. Today there were 10 runs, with a total of 110 follows.
