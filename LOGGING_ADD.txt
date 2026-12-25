@@ -9985,3 +9985,19 @@ feed.34.post.embed.`app.bsky.embed.recordWithMedia#view`.record.record.`app.bsky
 time diff: 0:00:17.433234 | completed run at: 2026-12-25 09:01:01.586660-05:00
 cur followers: 49208 | now following: 20643
 ____________________
+
+2026-12-25 11:00:42.706506-05:00
+prior followers: 49209 | previously following: 20643
+Feed 'Siamese Cats':
+  Followed 10 new users!
+    Of those follows, 8 were posters and 2 were from likes.
+  94 posts in total were viewed during this run.
+  Skipped Posts: (3) - 0 posts were previously seen, 3 were from users already followed, 0 were your posts.
+  Mutuals: 25 posts were from users that follow you, and these posts were liked.
+  Unprocessed: (11) - 2 posts had no media attached, and 9 posts had videos attached.
+  Processed: 55 posts had pics attached: 8 were identified as cat pics and 46 were not cats.
+  1 ERROR(S) ENCOUNTERED PROCESSING PICS FROM THIS FEED 
+pg3 #2. ValueError('Unable to infer channel dimension format'): Unable to infer channel dimension format
+time diff: 0:00:37.673744 | completed run at: 2026-12-25 11:01:20.380250-05:00
+cur followers: 49209 | now following: 20653
+____________________
