@@ -10385,3 +10385,20 @@ An error occurred (ValidationException) when calling the UpdateItem operation: 1
 time diff: 0:00:01.301562 | completed run at: 2026-12-26 16:00:27.567193-05:00
 cur followers: 49233 | now following: 20881
 ____________________
+
+2026-12-26 17:00:26.816760-05:00
+prior followers: 49234 | previously following: 20881
+Feed 'Caturday':
+  Followed 17 new users!
+    Of those follows, 11 were posters and 6 were from likes.
+  96 posts in total were viewed during this run.
+  Skipped Posts: (7) - 0 posts were previously seen, 7 were from users already followed, 0 were your posts.
+  Mutuals: 17 posts were from users that follow you, and these posts were liked.
+  Unprocessed: (18) - 2 posts had no media attached, and 16 posts had videos attached.
+  Processed: 54 posts had pics attached: 11 were identified as cat pics and 41 were not cats.
+  2 ERROR(S) ENCOUNTERED PROCESSING PICS FROM THIS FEED 
+pg1 #14. ValueError('Unable to infer channel dimension format'): Unable to infer channel dimension format
+pg3 #16. ValueError('Unable to infer channel dimension format'): Unable to infer channel dimension format
+time diff: 0:00:35.220953 | completed run at: 2026-12-26 17:01:02.037713-05:00
+cur followers: 49234 | now following: 20898
+____________________
