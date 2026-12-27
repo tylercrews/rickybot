@@ -10621,3 +10621,21 @@ pg2 #21. ValueError('Unable to infer channel dimension format'): Unable to infer
 time diff: 0:00:33.744681 | completed run at: 2026-12-27 15:01:11.691804-05:00
 cur followers: 49253 | now following: 21048
 ____________________
+
+2026-12-27 17:00:38.073405-05:00
+prior followers: 49256 | previously following: 21048
+Feed 'Siamese Cats':
+  Followed 14 new users!
+    Of those follows, 9 were posters and 5 were from likes.
+  114 posts in total were viewed during this run.
+  Skipped Posts: (2) - 0 posts were previously seen, 2 were from users already followed, 0 were your posts.
+  Mutuals: 25 posts were from users that follow you, and these posts were liked.
+  Unprocessed: (13) - 1 posts had no media attached, and 12 posts had videos attached.
+  Processed: 74 posts had pics attached: 9 were identified as cat pics and 62 were not cats.
+  3 ERROR(S) ENCOUNTERED PROCESSING PICS FROM THIS FEED 
+pg1 #14. ValueError('Unable to infer channel dimension format'): Unable to infer channel dimension format
+pg2 #34. ValueError('Unable to infer channel dimension format'): Unable to infer channel dimension format
+pg3 #2. ValueError('Unable to infer channel dimension format'): Unable to infer channel dimension format
+time diff: 0:00:46.077884 | completed run at: 2026-12-27 17:01:24.151289-05:00
+cur followers: 49256 | now following: 21062
+____________________
