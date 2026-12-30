@@ -4108,3 +4108,5 @@ LOGGING_DEL_04
   80 did not follow back and were deleted. 
   7 accounts no longer exist. 
   11.11% Conversion Rate.
+2026-12-30 04:00:18.022050-05:00: Processed 109 users from the list of 109. From this batch of deletions 10 users followed back, 99 did not follow back and were deleted, and 5 accounts no longer exist. 95 of the unfollowed users were successfully muted, with 3 errors.
+  Follows count - now: 21189 | prev: 21281| mutes: 49
