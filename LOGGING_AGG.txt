@@ -788,3 +788,4 @@ LOGGING_AGG_02
 2026-12-30: Successfully aggregated follows from TUE. Today there were 12 runs, with a total of 181 follows.
 2026-12-31: Successfully aggregated follows from WED. Today there were 12 runs, with a total of 140 follows.
 2027-01-01: Successfully aggregated follows from THU. Today there were 12 runs, with a total of 134 follows.
+2027-01-02: Successfully aggregated follows from FRI+SAT. Today there were 15 runs, with a total of 182 follows.
