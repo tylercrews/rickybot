@@ -11677,3 +11677,20 @@ pg1 #5. <HTTPError 502: 'Bad Gateway'>: HTTP Error 502: Bad Gateway
 time diff: 0:00:21.206804 | completed run at: 2027-01-02 07:00:47.098401-05:00
 cur followers: 49376 | now following: 21280
 ____________________
+
+2027-01-02 08:00:25.833936-05:00
+prior followers: 49377 | previously following: 21280
+Feed 'Caturday':
+  Followed 5 new users!
+    Of those follows, 5 were posters and 0 were from likes.
+  111 posts in total were viewed during this run.
+  Skipped Posts: (34) - 31 posts were previously seen, 3 were from users already followed, 0 were your posts.
+  Mutuals: 17 posts were from users that follow you, and these posts were liked.
+  Unprocessed: (13) - 1 posts had no media attached, and 12 posts had videos attached.
+  Processed: 47 posts had pics attached: 5 were identified as cat pics and 40 were not cats.
+  2 ERROR(S) ENCOUNTERED PROCESSING PICS FROM THIS FEED 
+pg2 #19. ValueError('Unable to infer channel dimension format'): Unable to infer channel dimension format
+pg2 #34. ValueError('Unable to infer channel dimension format'): Unable to infer channel dimension format
+time diff: 0:00:28.354532 | completed run at: 2027-01-02 08:00:54.188468-05:00
+cur followers: 49377 | now following: 21285
+____________________
