@@ -11598,3 +11598,19 @@ Feed 'Caturday':
 time diff: 0:00:18.176656 | completed run at: 2027-01-02 02:00:44.054499-05:00
 cur followers: 49371 | now following: 21223
 ____________________
+
+2027-01-02 03:00:26.006062-05:00
+prior followers: 49371 | previously following: 21223
+Feed 'Caturday':
+  Followed 1 new user!
+    Of those follows, 1 were posters and 0 were from likes.
+  112 posts in total were viewed during this run.
+  Skipped Posts: (71) - 71 posts were previously seen, 0 were from users already followed, 0 were your posts.
+  Mutuals: 3 posts were from users that follow you, and these posts were liked.
+  Unprocessed: (8) - 0 posts had no media attached, and 8 posts had videos attached.
+  Processed: 30 posts had pics attached: 1 were identified as cat pics and 28 were not cats.
+  1 ERROR(S) ENCOUNTERED PROCESSING PICS FROM THIS FEED 
+pg1 #8. ValueError('Unable to infer channel dimension format'): Unable to infer channel dimension format
+time diff: 0:00:18.501439 | completed run at: 2027-01-02 03:00:44.507501-05:00
+cur followers: 49371 | now following: 21224
+____________________
